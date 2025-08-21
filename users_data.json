@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "email": "junhoe99@naver.com",
+      "user_name": "김준회",
+      "job_skill": "Fabless, Design house",
+      "experience": "IOT",
+      "salary": "",
+      "regions": [
+        "서울",
+        "경기"
+      ],
+      "search_type": "company_search",
+      "first_search_date": "2025-08-21T23:59:40.756888",
+      "last_search_date": "2025-08-21T23:59:40.757139",
+      "search_count": 1,
+      "is_newsletter_subscriber": false
+    }
+  ]
+}

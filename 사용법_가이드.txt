@@ -1,0 +1,105 @@
+📧 뉴스레터 자동화 시스템 사용 가이드
+===========================================
+
+🚀 1단계: Gmail 설정
+1. Gmail_Setup_Guide.txt 파일을 보고 Gmail 앱 비밀번호 생성
+2. gmail_test.py 파일을 열어서 실제 Gmail 정보 입력:
+   - GMAIL_USER = "당신의gmail@gmail.com"
+   - GMAIL_APP_PASSWORD = "16자리앱비밀번호"
+
+🕐 2단계: 발송 시간 설정
+webb.py 파일에서 SEND_TIMES 변경:
+
+📝 3단계: 웹사이트에서 구독자 등록
+1. python webb.py 실행
+2. http://127.0.0.1:5002 접속
+3. 뉴스레터 구독 신청
+
+✅ 4단계: 테스트 및 실제 발송
+테스트: python test_email.py
+실제발송: python gmail_test.py (Gmail 정보 입력 후)
+
+🔄 5단계: 자동화 실행
+python webb.py 실행하면 자동으로:
+
+📊 로그 확인
+- newsletter_config.json: 구독자 정보
+📁 final_project/
+├─🖥️ webb.py                    # 메인 Flask 웹 서버, 라우트 및 컨트롤러 로직
+├─📝 cotent_summarize.py        # 콘텐츠 요약 기능
+├─📧 my_email.py                # 기본 이메일 발송 함수
+├─📰 news_cralwer.py            # 뉴스 크롤링 및 데이터 수집
+├─⏰ scheduler.py               # 뉴스레터 자동 발송 스케줄러
+├─🏢 company_search.py          # 기업 정보 검색 서비스 (신규 분리)
+├─🎓 training_search.py         # 훈련 정보 검색 서비스 (신규 분리)
+├─� email_service.py           # 고급 이메일 템플릿 및 발송 서비스 (신규 분리)
+├─�📋 newsletter_config.json     # 뉴스레터 구독자 및 설정 데이터
+├─📊 newsletter_log.json        # 뉴스레터 발송 로그
+├─👤 users_data.json            # 사용자 정보 및 검색 조건 데이터
+├─💬 feedback.json              # 사용자 피드백 데이터
+├─� company_search_log.json    # 기업 검색 로그 (자동 생성)
+├─📚 training_search_log.json   # 훈련 검색 로그 (자동 생성)
+├─�🛠️ Gmail_Setup_Guide.txt      # Gmail 설정 가이드
+├─📚 사용법_가이드.txt          # 서비스 사용법 가이드
+├─🗂️ __pycache__/               # 파이썬 캐시 파일
+│   ├─ cotent_summarize.cpython-313.pyc
+│   ├─ my_email.cpython-313.pyc
+│   ├─ news_cralwer.cpython-313.pyc
+│   ├─ scheduler.cpython-313.pyc
+│   └─ webb.cpython-313.pyc
+└─🖼️ templates/                 # HTML 템플릿 폴더
+   ├─🏠 landing.html           # 메인 페이지(서비스 소개, 메뉴, 피드백)
+   ├─🔍 main.html              # 기업/훈련 통합 검색 폼 및 안내
+   ├─✏️ manage.html            # 사용자 정보 관리 및 수정
+   ├─📰 newsletter.html        # 뉴스레터 구독 폼 및 안내
+   ├─📑 results.html           # 검색 결과 페이지
+   ├─✅ success.html           # 구독/검색 성공 안내
+   └─✏️ update_subscriber.html # 사용자 정보 수정 폼
+
+=== 🎯 기능별 모듈 분리 완료 ===
+
+✅ 기능1 (기업/훈련 검색):
+   📍 company_search.py     → 기업 정보 크롤링, 필터링, 검색 로직
+   📍 training_search.py    → HRD-Net API 연동, 훈련 정보 검색
+   📍 email_service.py      → 검색 결과 이메일 템플릿 및 발송
+
+✅ 기능2 (뉴스레터):
+   📍 news_cralwer.py      → 뉴스 수집
+   📍 cotent_summarize.py  → 뉴스 요약
+   📍 my_email.py          → 기본 이메일 발송
+   📍 scheduler.py         → 자동 발송 스케줄링
+
+✅ 공통 기능:
+   📍 webb.py             → 웹 서버, 라우팅, 통합 제어
+   📍 email_service.py    → 고급 이메일 템플릿 (피드백, 검색결과)
+
+=== 🏗️ 아키텍처 개선 사항 ===
+
+1. 🔀 관심사 분리 (Separation of Concerns)
+   - 각 기능별로 독립적인 모듈 구성
+   - 비즈니스 로직과 웹 라우팅 분리
+   - 재사용 가능한 서비스 클래스 구조
+
+2. 🧩 모듈화 설계
+   - CompanySearchService: 기업 검색 전담
+   - TrainingSearchService: 훈련 검색 전담  
+   - EmailService: 이메일 템플릿 및 발송 전담
+
+3. 🔄 하위 호환성 유지
+   - 기존 webb.py 함수들과 호환되는 wrapper 함수 제공
+   - 모듈 import 실패 시 백업 로직 동작
+
+4. 📝 로그 및 모니터링
+   - 각 서비스별 독립적인 로그 파일 생성
+   - 검색 패턴 분석 가능한 구조화된 로그
+
+=== 🚀 확장성 향상 ===
+
+✨ 이제 각 기능을 독립적으로 개발/테스트/배포 가능
+✨ 새로운 검색 소스나 이메일 템플릿 쉽게 추가 가능
+✨ 마이크로서비스 아키텍처로의 전환 준비 완료
+   └─🛠️ update_subscriber.html # 사용자 정보 개별 수정 폼
+------------
+- 이메일이 안 옴: gmail_test.py로 테스트
+- 스팸함 확인: Gmail 스팸함 체크
+- 시간 확인: webb.py의 SEND_TIMES 확인

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5ac5d3f7",
+    "name": "김철종",
+    "email": "cdkj@naver.com",
+    "message": "fadadfs",
+    "timestamp": "2025-08-21 16:00:35",
+    "status": "new"
+  },
+  {
+    "id": "53f22a8d",
+    "name": "익명",
+    "email": "",
+    "message": "dwasda",
+    "timestamp": "2025-08-20 16:54:03",
+    "status": "new"
+  },
+  {
+    "id": "8338cae3",
+    "name": "익명",
+    "email": "",
+    "message": "dwadsd",
+    "timestamp": "2025-08-20 13:50:24",
+    "status": "new"
+  }
+]
