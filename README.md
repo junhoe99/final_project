@@ -26,15 +26,10 @@
 - **Unified Results**: 여러 데이터 소스 통합 검색 결과
 
 ### 📧 Feature 2 - Email Automation
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6b4ed8b5-f649-4ad8-a4d6-75962f22db7e" />
-- 사용자가 선택한 키워드의 뉴스를 크롤링 및 내용 요약
-- 사용자가 선택한 시간대에 매일매일 뉴스레터를 전송
-- NAVER API를 활용한 뉴스 crawling
-- Python lib. 을 활용한 뉴스정보 요약
-- 발송 추적 및 로그
-- 
-### 📧 Email Automation
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/e7a946c2-ee8f-4084-b6eb-a781f37536a0" />
 
+- **New Crawling & Brefieng** : 사용자가 선택한 키워드의 뉴스를 크롤링 및 내용 요약
+- **Email Automation** :사용자가 선택한 시간대에 매일매일 뉴스레터를 전송
 
 ## Architecture
 
