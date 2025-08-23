@@ -24,26 +24,15 @@
 - 사용자 선호도 관리
 - 발송 추적 및 로그
 
-## Quick Start
-
-```bash
-# 의존성 설치
-pip install -r requirements.txt
-
-# 애플리케이션 실행
-python webb.py
-```
-
-웹 인터페이스에 접속하려면 `http://localhost:2003`을 방문하세요.
-
 ## Architecture
 
 - **Backend**: Flask 웹 애플리케이션
 - **Email**: 네이버 메일 SMTP
 - **News**: RSS 피드 수집 및 요약
-- **Search**: REST API 연동 (Work-net, HRD-Net)
+- **Search**: API 연동 (Work-net, HRD-Net)
 - **Scheduler**: 내장 백그라운드 작업 스케줄러
-
+- **Server 구축** : AWS EC2 가상서버를 활용해 서버 구축
+- 
 ## Configuration
 
 뉴스레터 설정은 `newsletter_config.json`을 통해 관리됩니다:
@@ -51,6 +40,3 @@ python webb.py
 - 발송 일정
 - 콘텐츠 카테고리
 
-## License
-
-MIT License
