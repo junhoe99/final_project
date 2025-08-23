@@ -42,15 +42,15 @@
 
 ## Result
 - **Feature 1**
--- 이메일 발송 :
+**이메일 발송** :
   <img width="1582" height="43" alt="image" src="https://github.com/user-attachments/assets/83adedfc-46c8-4194-99a5-9d1fa9ceb99c" />
 
--- 이메일 내용 :
+**이메일 내용** :
   <img width="722" height="661" alt="image" src="https://github.com/user-attachments/assets/13941936-2f69-4801-91b9-a5d14c5248b0" />
 
 - **Feature 2**
--- 이메일 발송 :
+**이메일 발송** :
 <img width="1581" height="42" alt="image" src="https://github.com/user-attachments/assets/622f3dbd-65e4-4085-af6a-27e531cdf843" />
 
--- 이메일 내용 :
+**이메일 내용** :
 <img width="757" height="698" alt="image" src="https://github.com/user-attachments/assets/821bfee4-0b8c-48ec-8131-082e4a5d3e79" />
