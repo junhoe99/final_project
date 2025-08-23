@@ -29,10 +29,10 @@
 - **Backend**: Flask 웹 애플리케이션
 - **Email**: 네이버 메일 SMTP
 - **News**: RSS 피드 수집 및 요약
-- **Search**: API 연동 (Work-net, HRD-Net)
+- **Search**: API 연동 (NAVER, Work-net, HRD-Net)
 - **Scheduler**: 내장 백그라운드 작업 스케줄러
 - **Server 구축** : AWS EC2 가상서버를 활용해 서버 구축
-- 
+
 ## Configuration
 
 뉴스레터 설정은 `newsletter_config.json`을 통해 관리됩니다:
