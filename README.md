@@ -1,9 +1,14 @@
 # Brief_and_Link
 > 자동화된 뉴스 브리핑과 통합 채용 검색 플랫폼
 
-## Overview
+## Purpose of development
+일분일초가 아까운 반도체 업계 취준생들에게 매일 간단하게 요약된, 양질의 업계정보를 제공하는 것을 목표로 함!
 
+
+## Overview
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/620fc099-ac59-4412-90ae-1c73ed47d597" />
 **Brief and Link**는 개인화된 뉴스 요약을 제공하고 반도체 산업 분야의 기업 및 훈련 프로그램에 대한 종합적인 검색 기능을 제공합니다.
+
 
 ## Features
 
@@ -13,16 +18,23 @@
 - 예약된 뉴스레터 발송
 - 사용자 관심사 기반 맞춤형 콘텐츠
 
-### 🔍 Integrated Search
+### 🔍 Feature 1 - Company Info. and Training course Search
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/d4a52b17-d21f-4f0d-8a50-a4daa8925325" />
+
 - **Company Search**: 실시간 기업 정보 및 채용 공고
 - **Training Search**: HRD-Net API 연동 훈련 프로그램 검색
 - **Unified Results**: 여러 데이터 소스 통합 검색 결과
 
-### 📧 Email Automation
-- 사용자 정의 가능한 발송 일정
-- HTML 뉴스레터 템플릿
-- 사용자 선호도 관리
+### 📧 Feature 2 - Email Automation
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6b4ed8b5-f649-4ad8-a4d6-75962f22db7e" />
+- 사용자가 선택한 키워드의 뉴스를 크롤링 및 내용 요약
+- 사용자가 선택한 시간대에 매일매일 뉴스레터를 전송
+- NAVER API를 활용한 뉴스 crawling
+- Python lib. 을 활용한 뉴스정보 요약
 - 발송 추적 및 로그
+- 
+### 📧 Email Automation
+
 
 ## Architecture
 
@@ -33,10 +45,13 @@
 - **Scheduler**: 내장 백그라운드 작업 스케줄러
 - **Server 구축** : AWS EC2 가상서버를 활용해 서버 구축
 
-## Configuration
+## Result
+- **Feature 1**
+<img width="1582" height="43" alt="image" src="https://github.com/user-attachments/assets/83adedfc-46c8-4194-99a5-9d1fa9ceb99c" />
 
-뉴스레터 설정은 `newsletter_config.json`을 통해 관리됩니다:
-- 구독자 선호도
-- 발송 일정
-- 콘텐츠 카테고리
+<img width="722" height="661" alt="image" src="https://github.com/user-attachments/assets/13941936-2f69-4801-91b9-a5d14c5248b0" />
 
+- **Feature 2**
+<img width="1581" height="42" alt="image" src="https://github.com/user-attachments/assets/622f3dbd-65e4-4085-af6a-27e531cdf843" />
+
+<img width="757" height="698" alt="image" src="https://github.com/user-attachments/assets/821bfee4-0b8c-48ec-8131-082e4a5d3e79" />
